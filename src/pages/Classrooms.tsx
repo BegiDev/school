@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { MapPin, Users, BookOpen, Monitor } from 'lucide-react';
 import { classrooms } from '../data/mockData';
 

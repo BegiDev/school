@@ -16,7 +16,7 @@ export default function Location() {
           <div className="lg:col-span-2">
             <div className="bg-white rounded-lg shadow-md overflow-hidden">
               <div className="h-96 bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2963.6311800051303!2d67.83867887589184!3d40.119323971488974!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38b295148668af2d%3A0x53c03068b471e0f!2s27-sonli%20umumiy%20o&#39;rta%20ta&#39;lim%20maktabi!5e1!3m2!1sen!2s!4v1758214381166!5m2!1sen!2s" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" className='h-96 w-full'></iframe>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2963.6311800051303!2d67.83867887589184!3d40.119323971488974!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38b295148668af2d%3A0x53c03068b471e0f!2s27-sonli%20umumiy%20o&#39;rta%20ta&#39;lim%20maktabi!5e1!3m2!1sen!2s!4v1758214381166!5m2!1sen!2s" loading="lazy" className='h-96 w-full'></iframe>
 
               </div>
               <div className="p-6">
